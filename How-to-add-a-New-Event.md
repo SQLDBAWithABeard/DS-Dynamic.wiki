@@ -41,7 +41,9 @@ data: datasaturday00XX
 
 ### The data file
 
-The data file holds the data for your event. This is the file that you will update as your event progresses. It is created in the [_data/events](../_data/events) directory.
+The data file holds the data for your event. This is the file that you will update as your event progresses. It is created in the [_data/events](../_data/events) directory. It is best to use Azure Data Studio or Visual Studio to edit this code and to check the problems tab as this will quickly show you where there is malformed yaml.
+
+![image](https://user-images.githubusercontent.com/6729780/110810508-c7d3c700-827d-11eb-80e8-2a813546f324.png)
 
 It must be named exactly `datasaturday` plus the 4 digits with leading zeros of your event and with a `yml` extension. for example `datasaturday0007.yml`
 
@@ -103,4 +105,4 @@ join:
 - **speakerlisturl** - This works in conjunction with the `callforspeakers` entry below. When `callforspeakers` is true it will display a call for action button to the URL you provide. When the `callforspeakers` is set to false you put your Sessionize SpeakerWall API URL and it will display the Speaker Wall.
 - **callforspeakers** - This will be true at first and then false as described above
 - **volunteerrequesturl** - If you want a link for people to volunteer place it here
-- **organizers** - Add the details of the organizers and their contact details here. You can add as many as you wish.
+- **organizers** - Add the details of the organizers and their contact details here. You can add as many as you wish. make sure to use the full twitter URL and not the `@`sign
