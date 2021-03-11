@@ -5,6 +5,7 @@ To add a new event, you will need to
 - Fork the repository - [Instructions to fork a repository](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/)
 - Create a branch (so that your changes are separate) [The above post has instructions here to create a branch](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/#create-a-new-branch-for-your-changes)
 - Create two files
+- Check your yaml
 - Create a Pull Request (PR) in the Data Saturdays Repo [The blog post also shows how to create a PR](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/#create-a-pull-request-from-your-repository-back-to-the-original-one)
 
 As you progress through your event timeline you will need to update the data file using the same method.
@@ -111,3 +112,7 @@ join:
 - **callforspeakers** - This will be true at first and then false as described above
 - **volunteerrequesturl** - If you want a link for people to volunteer place it here
 - **organizers** - Add the details of the organizers and their contact details here. You can add as many as you wish. make sure to use the full twitter URL and not the `@`sign
+
+## Check your yaml
+
+Before creating your PR. Please check your yaml is correctly formed. The best way to do this is to use the [YAML extension]((https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) in VS Code or Azure Data Studio and look for the problems. This will save you many hours of frustration with spaces ;-)
