@@ -6,14 +6,14 @@ To add a new event, you will need to
 - Create a branch (so that your changes are separate) [The above post has instructions here to create a branch](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/#create-a-new-branch-for-your-changes)
 - Create two files
 - Check your yaml
-- Create a Pull Request (PR) in the Data Saturdays Repo [The blog post also shows how to create a PR](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/#create-a-pull-request-from-your-repository-back-to-the-original-one)
+- Create a Pull Request (PR) in the Data Saturdays Repo [The blog post also shows how to create a PR here](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/#create-a-pull-request-from-your-repository-back-to-the-original-one)
 
 As you progress through your event timeline you will need to update the data file using the same method.
 
 - When call for speakers ends, set the `callforspeakers` to false
 - When your schedule is announced, add your Sessionize SpeakerWall and Schedule URLs See [https://sessionize.com/developers](https://sessionize.com/developers)
 - As you get sponsors
-- When your event is finished, maybe you want ot update the description with links to videos, slides or demo code
+- When your event is finished, maybe you want to update the description with links to videos, slides, or demo code
 
 ## Two files
 
@@ -44,7 +44,7 @@ data: datasaturday00XX
 
 The data file holds the data for your event. This is the file that you will update as your event progresses. It is created in the [_data/events](../_data/events) directory. 
 
-It is best to use Azure Data Studio or Visual Studio with [the YAML extension installed](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) to edit this code and to check the problems tab as this will quickly show you where there is malformed yaml.
+It is best to use Azure Data Studio or Visual Studio with [the YAML extension installed](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) to edit this code and to check the problems tab as this will quickly show you where there is malformed YAML.
 
 ![image](https://user-images.githubusercontent.com/6729780/110810508-c7d3c700-827d-11eb-80e8-2a813546f324.png)
 
@@ -58,7 +58,7 @@ date: The date of your event in YYYY-MM-DD HH:mm:ss TZ IE 2021-06-12 08:00:00 -0
 
 description: "Place the description of your event here inside the double quotes, you may use HTML. You MUST escape double quotes with a backslash \
 
-If you wish to add images they must be placed in a directory named the 4 digit of your event in the assets/events directory. (Look in the repo for examples)
+If you wish to add images they must be placed in a directory named the 4 digits of your event in the assets/events directory. (Look in the repo for examples)
 
 and referenced /assets/img/events/00XX/img.png for example <img src=\"/assets/img/events/0007/data.sql_.saturday.jpg\" width=\"225\" height=\"225\">
 
@@ -66,12 +66,12 @@ Line breaks need to be entered as <br>
 "
 registrationurl: This is your registration URL
 join:
-  description: Click on the room you want to join. You can change room at any time to attend the sessions that you prefer.
+  description: Click on the room you want to join. You can change rooms at any time to attend the sessions that you prefer.
   rooms:
     - name: Room 1
       url: you can add more rooms if you have a virtual event. You can remove these if you do not know yet.
 
-scheduleurl: This is your schedule URL from sessionize. You can leave this blank until you have it.
+scheduleurl: This is your schedule URL from Sessionize. You can leave this blank until you have it.
 
 sponsors:
   - link: https://yoursponsorlink
@@ -87,12 +87,12 @@ organizers:
     twitter: https://twitter.com/TWITTERNAME
     email: Contact email or not
 ````
-- **name** - This is the name of your event inside double quotes - for example - `"Data Saturday #7 - Los Angeles"`
+- **name** - This is the name of your event inside double-quotes - for example - `"Data Saturday #7 - Los Angeles"`
 - **date** - The date of your event in YYYY-MM-DD HH:mm:ss TZ format - for example `2021-06-12 08:00:00 -0000`
-- **description** - The description of your event, be as descriptive as you wish. You may use HTML. You **may not** use scripts .You **<u>MUST</u>** escape double quotes with a backslash `\`.
-If you wish to add images they must be placed in a directory named the 4 digit of your event in the [assets/events]((../assets/events)) directory. (Look in the repo for examples). You can reference the images in this way `/assets/img/events/00XX/img.png` for example `<img src=\"/assets/img/events/0007/data.sql_.saturday.jpg\" width=\"225\" height=\"225\">`
+- **description** - The description of your event, be as descriptive as you wish. You may use HTML. You **may not** use scripts.You **<u>MUST</u>** escape double quotes with a backslash `\`.
+If you wish to add images they must be placed in a directory named the 4 digits of your event in the [assets/events]((../assets/events)) directory. (Look in the repo for examples). You can reference the images in this way `/assets/img/events/00XX/img.png` for example `<img src=\"/assets/img/events/0007/data.sql_.saturday.jpg\" width=\"225\" height=\"225\">`
 Line breaks need to be entered as `<br>`
-- **registrationurl** This is your registration URL. You can leave this blank at first and update later if need be.
+- **registrationurl** This is your registration URL. You can leave this blank at first and update it later if need be.
 - **rooms** - If you are a virtual event with multiple tracks, you can add the name and the entry URL to those rooms
 ````
   rooms:
@@ -101,7 +101,7 @@ Line breaks need to be entered as `<br>`
     - name: Room 2 The cool one
       url: https://
 ````
-As you probably won't have this detail when starting you can remove the name and url entries leaving
+As you probably won't have this detail when starting you can remove the name and URL entries leaving
 ````
 join:
   description: Click on the room you want to join. You can change room at any time to attend the sessions that you prefer.
@@ -113,6 +113,6 @@ join:
 - **volunteerrequesturl** - If you want a link for people to volunteer place it here
 - **organizers** - Add the details of the organizers and their contact details here. You can add as many as you wish. make sure to use the full twitter URL and not the `@`sign
 
-## Check your yaml
+## Check your YAML
 
-Before creating your PR. Please check your yaml is correctly formed. The best way to do this is to use the [YAML extension]((https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) in VS Code or Azure Data Studio and look for the problems. This will save you many hours of frustration with spaces ;-)
+Before creating your PR. Please check your YAML is correctly formed. The best way to do this is to use the [YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) in VS Code or Azure Data Studio and look for the problems. This will save you many hours of frustration with spaces ;-)
