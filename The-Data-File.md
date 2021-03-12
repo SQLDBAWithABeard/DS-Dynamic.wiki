@@ -48,8 +48,8 @@ You will then need to add the required information for your event
 
 - **name** - This is the name of your event inside double-quotes - for example - `"Data Saturday #7 - Los Angeles"`
 - **date** - The date of your event in YYYY-MM-DD HH:mm:ss TZ format - for example `2021-06-12 08:00:00 -0000`
-- **description** - The description of your event, be as descriptive as you wish. You may use HTML. You **may not** use scripts.You **<u>MUST</u>** escape double quotes with a backslash `\`.
-If you wish to add images they must be placed in a directory named the 4 digits of your event in the [assets/events]((../assets/events)) directory. (Look in the repo for examples). You can reference the images in this way `/assets/img/events/00XX/img.png` for example `<img src=\"/assets/img/events/0007/data.sql_.saturday.jpg\" width=\"225\" height=\"225\">`
+- **description** - The description of your event, be as descriptive as you wish. You may use HTML. You **may not** use scripts.You **<u>MUST</u>** escape double quotes with a backslash `\`.  
+If you wish to add images they must be placed in a directory named the 4 digits of your event in the [assets/events]((../assets/events)) directory. (Look in the repo for examples). You can reference the images in this way `/assets/img/events/00XX/img.png` for example `<img src=\"/assets/img/events/0007/data.sql_.saturday.jpg\" width=\"225\" height=\"225\">`  
 Line breaks need to be entered as `<br>`
 - **registrationurl** This is your registration URL. You can leave this blank at first and update it later if need be.
 - **rooms** - If you are a virtual event with multiple tracks, you can add the name and the entry URL to those rooms
