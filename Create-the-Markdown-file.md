@@ -1,6 +1,6 @@
 ### The markdown file
 
-The markdown file is the first one to create. This gets created in the [_posts](../_posts) directory.
+The markdown file is the first one to create. This gets created in the [_posts](../_posts) directory. Check the [_data](_data) directory for the last event number that was used if you haven't already.
 
 It must be named in this format YYYY-MM-DD-datasaturdayXXXX.md where XXXX is the next number available. (Be aware the files in this directory are ordered by the date and not the number!). An example name is `2021-06-12-datasaturday0007.md`. In this file paste all of the following content
 
