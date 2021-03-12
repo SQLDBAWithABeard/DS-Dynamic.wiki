@@ -23,3 +23,6 @@ Clicking on the Problems tab will show the "problem" and the location. Clicking 
 ![image](https://user-images.githubusercontent.com/6729780/110961245-7bed5480-8347-11eb-95b7-a04a6cc0eda0.png)
 
 You will need to fix the file so that the problems go away. It will automatically refresh after a brief period of time. With YAML the problem is often to do with spaces. In the example above, there is an extra space before call for speakers.
+
+Next - [Check your YAML](check-your-yaml) or if you are confident that you have no issues in your YAML file (The Problems tab is empty) - [Create a Pull Request to the Data Saturdays GitHub repository](How-to-add-a-New-Event)
+
