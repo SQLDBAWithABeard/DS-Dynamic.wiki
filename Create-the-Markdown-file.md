@@ -19,3 +19,4 @@ data: datasaturday00XX
 - The data needs to be exactly `datasaturday` plus the 4 digits with leading zeros of your event. for example `datasaturday0007`
 - Don't change any other value. Remember to save it!
 
+Next [Create The Data File](The-data-file)
