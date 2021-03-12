@@ -4,7 +4,7 @@ To add a new event, you will need to follow the steps below. We suggest that you
 
 - Fork the repository - [Instructions to fork a repository](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/)
 - Create a branch (so that your changes are separate) [The above post has instructions here to create a branch](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/#create-a-new-branch-for-your-changes)
-- Create two files
+- Check the [_data](_data) directory for the last event number that was used and then
     - [Create The Markdown file](Create-the-markdown-file)
     - [Create The Data File](The-data-file)
 - [Check your YAML](check-your-yaml) - This is really important
