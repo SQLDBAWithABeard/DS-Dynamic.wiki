@@ -6,7 +6,7 @@ It is best to use Visual Studio Code with [the YAML extension installed](https:/
 
 ![image](https://user-images.githubusercontent.com/6729780/110810508-c7d3c700-827d-11eb-80e8-2a813546f324.png)
 
-It must be named exactly `datasaturday` plus the 4 digits with leading zeros of your event and with a `yml` extension. for example `datasaturday0007.yml`
+The file must be named exactly `datasaturday` plus the 4 digits with leading zeros of your event and with a `yml` extension. for example `datasaturday0007.yml`
 
 In this file paste all the following 
 
@@ -45,6 +45,9 @@ organizers:
     twitter: https://twitter.com/TWITTERNAME
     email: Contact email or not
 ````
+
+You will then need to add the required information for your event  
+
 - **name** - This is the name of your event inside double-quotes - for example - `"Data Saturday #7 - Los Angeles"`
 - **date** - The date of your event in YYYY-MM-DD HH:mm:ss TZ format - for example `2021-06-12 08:00:00 -0000`
 - **description** - The description of your event, be as descriptive as you wish. You may use HTML. You **may not** use scripts.You **<u>MUST</u>** escape double quotes with a backslash `\`.
