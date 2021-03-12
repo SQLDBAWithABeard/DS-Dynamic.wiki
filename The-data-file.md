@@ -2,7 +2,7 @@
 
 The data file holds the data for your event. This is the file that you will update as your event progresses. It is created in the [_data/events](../_data/events) directory. 
 
-It is best to use Azure Data Studio or Visual Studio with [the YAML extension installed](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) to edit this code and to check the problems tab as this will quickly show you where there is malformed YAML.
+It is best to use Visual Studio Code with [the YAML extension installed](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) to edit this code and to check the problems tab as this will quickly show you where there is malformed YAML.
 
 ![image](https://user-images.githubusercontent.com/6729780/110810508-c7d3c700-827d-11eb-80e8-2a813546f324.png)
 
@@ -71,6 +71,4 @@ join:
 - **volunteerrequesturl** - If you want a link for people to volunteer place it here
 - **organizers** - Add the details of the organizers and their contact details here. You can add as many as you wish. make sure to use the full twitter URL and not the `@`sign
 
-## Check your YAML
 
-Before creating your PR. Please check your YAML is correctly formed. The best way to do this is to use the [YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) in VS Code or Azure Data Studio and look for the problems. This will save you many hours of frustration with spaces ;-)
