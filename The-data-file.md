@@ -74,4 +74,4 @@ join:
 - **volunteerrequesturl** - If you want a link for people to volunteer place it here
 - **organizers** - Add the details of the organizers and their contact details here. You can add as many as you wish. make sure to use the full twitter URL and not the `@`sign
 
-
+Next - [Check your YAML](check-your-yaml) or if you are confident that you have no issues in your YAML file (The Problems tab is empty) - [Create a Pull Request to the Data Saturdays GitHub repository](How-to-add-a-New-Event)
