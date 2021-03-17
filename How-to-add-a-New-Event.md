@@ -8,6 +8,7 @@ To add a new event, you will need to follow the steps below. We suggest that you
     - [Create The Markdown file](Create-the-markdown-file)
     - [Create The Data File](The-data-file)
 - [Check your YAML](check-your-yaml) - This is really important
+- Sync Your Local Repository with GitHub
 - Create a Pull Request (PR) in the Data Saturdays Repo [The blog post also shows how to create a PR here](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/#create-a-pull-request-from-your-repository-back-to-the-original-one)
 
 
